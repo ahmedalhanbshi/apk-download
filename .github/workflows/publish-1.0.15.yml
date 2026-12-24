@@ -1,0 +1,31 @@
+name: Publish Hisn Yawmak 1.0.15
+on:
+  push:
+    branches:
+      - release-1.0.15
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Fetch only the public tested APK and verify sha256
+        run: |
+          set -euo pipefail
+          git clone --depth 1 --branch release-1.0.15 "https://github.com/${GITHUB_REPOSITORY}.git" release-checkout
+          test "$(git -C release-checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          echo 'e7cc59fb008ef4e4e34844890dd9134fc484cfe6564504bd2aa1aa94114f7ed7  release-checkout/app-release.apk' | sha256sum --check
+          cp release-checkout/app-release.apk 'Hisn-Yawmak-1.0.15+15.apk'
+      - name: Publish the verified release for the in-app updater
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if gh release view v1.0.15 --repo "$GH_REPO" >/dev/null 2>&1; then
+            echo 'Release already exists; refusing to replace it.'
+            exit 1
+          fi
+          gh release create v1.0.15 'Hisn-Yawmak-1.0.15+15.apk' --repo "$GH_REPO" --target 09e30381ec304840e8436d5965b7a6b55007f239 --title 'حصّن يومك 1.0.15 (نسخة تجريبية)' --notes 'معاينات فعلية لأربعة أنماط للتسبيح والألوان والخطوط العربية، وتوضيح مؤثرات الحركة. ثبّت التحديث فوق النسخة الحالية دون حذف التطبيق. نسخة اختبار وليست إصدار Google Play.' --latest
+
