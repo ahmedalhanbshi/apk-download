@@ -1,0 +1,30 @@
+name: Publish Hisn Yawmak 1.0.17
+on:
+  push:
+    branches:
+      - release-1.0.17
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Fetch only the public tested APK and verify sha256
+        run: |
+          set -euo pipefail
+          git clone --depth 1 --branch release-1.0.17 "https://github.com/${GITHUB_REPOSITORY}.git" release-checkout
+          test "$(git -C release-checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          echo 'b41d3f64c3536faa8e65238b75b108a05a6e9cb7f19a0ef074bda7d28983bb0d  release-checkout/app-release.apk' | sha256sum --check
+          cp release-checkout/app-release.apk 'Hisn-Yawmak-1.0.17+17.apk'
+      - name: Publish the verified release for the in-app updater
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if gh release view v1.0.17 --repo "$GH_REPO" >/dev/null 2>&1; then
+            echo 'Release already exists; refusing to replace it.'
+            exit 1
+          fi
+          gh release create v1.0.17 'Hisn-Yawmak-1.0.17+17.apk' --repo "$GH_REPO" --target e1da6a0ae4fe430bf988bf8f2db87b20f6062651 --title 'حصّن يومك 1.0.17 (نسخة تجريبية)' --notes 'قلب بطاقة الذكر ثلاثي الأبعاد لعرض الشرح والعودة إلى نفس البطاقة مع حفظ العدد. يحتفظ بمراجعة الإصدار السابق. ثبّت التحديث فوق النسخة الحالية دون حذفها.' --latest
