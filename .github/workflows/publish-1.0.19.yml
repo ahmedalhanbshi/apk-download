@@ -1,0 +1,30 @@
+name: Publish Hisn Yawmak 1.0.19
+on:
+  push:
+    branches:
+      - release-1.0.19
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Fetch only the public tested APK and verify sha256
+        run: |
+          set -euo pipefail
+          git clone --depth 1 --branch release-1.0.19 "https://github.com/${GITHUB_REPOSITORY}.git" release-checkout
+          test "$(git -C release-checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          echo '489974e54956275181430ec1e6faa75de616f5c309c7ac80209af12e44be8abf  release-checkout/app-release.apk' | sha256sum --check
+          cp release-checkout/app-release.apk 'Hisn-Yawmak-1.0.19+19.apk'
+      - name: Publish the verified release for the in-app updater
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if gh release view v1.0.19 --repo "$GH_REPO" >/dev/null 2>&1; then
+            echo 'Release already exists; refusing to replace it.'
+            exit 1
+          fi
+          gh release create v1.0.19 'Hisn-Yawmak-1.0.19+19.apk' --repo "$GH_REPO" --target 4870babb90f5b473d758aaac25fb03f6c06459fe --title 'حصّن يومك 1.0.19 (نسخة تجريبية)' --notes 'تذكير بالذكر على مدار 24 ساعة افتراضيًا كل عشر دقائق، وتحديد ساعات التنبيهات اختياري. تحسين جدولة Android وخيار اختبار التنبيه والسماح بالتوقيت الدقيق. 167 اختبار تطبيق و11 اختبار توقيت ناجحة؛ تجربة وصول التنبيهات على الهاتف متبقية. حدّث فوق النسخة الحالية دون حذفها.' --latest
