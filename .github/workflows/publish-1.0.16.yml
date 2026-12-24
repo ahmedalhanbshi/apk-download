@@ -1,0 +1,30 @@
+name: Publish Hisn Yawmak 1.0.16
+on:
+  push:
+    branches:
+      - release-1.0.16
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Fetch only the public tested APK and verify sha256
+        run: |
+          set -euo pipefail
+          git clone --depth 1 --branch release-1.0.16 "https://github.com/${GITHUB_REPOSITORY}.git" release-checkout
+          test "$(git -C release-checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          echo '499a3b0d733911aca8d05b1afccdff4e1a389162a76937d997457da26b91f730  release-checkout/app-release.apk' | sha256sum --check
+          cp release-checkout/app-release.apk 'Hisn-Yawmak-1.0.16+16.apk'
+      - name: Publish the verified release for the in-app updater
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if gh release view v1.0.16 --repo "$GH_REPO" >/dev/null 2>&1; then
+            echo 'Release already exists; refusing to replace it.'
+            exit 1
+          fi
+          gh release create v1.0.16 'Hisn-Yawmak-1.0.16+16.apk' --repo "$GH_REPO" --target e677ed0ce34c4006ca50feda4b08a50022950ead --title 'حصّن يومك 1.0.16 (نسخة تجريبية)' --notes 'مراجعة تحريرية لشروح وفوائد 317 بطاقة، فصل الهوامش وعدد التكرار وتصحيح الإحالات. نسخة تجربة للمراجعة وليست اعتمادًا شرعيًا أو إصدار Google Play. ثبّت التحديث فوق النسخة الحالية دون حذفها.' --latest
