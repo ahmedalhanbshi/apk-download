@@ -219,7 +219,7 @@
 
     .screens {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 18px;
       margin-top: 16px;
     }
@@ -234,8 +234,15 @@
 
     .phone img {
       width: 100%;
+      height: auto;
       border-radius: 24px;
       display: block;
+    }
+
+    .phone figcaption {
+      color: var(--gold-dark);
+      font-weight: 800;
+      padding: 8px 2px 2px;
     }
 
     .footer {
@@ -316,8 +323,16 @@
       }
 
       .screens {
-        grid-template-columns: 1fr;
+        gap: 10px;
       }
+
+      .phone {
+        padding: 5px;
+        border-radius: 18px;
+      }
+
+      .phone img { border-radius: 13px; }
+      .phone figcaption { font-size: 13px; }
 
       .meta span {
         width: 100%;
@@ -398,16 +413,28 @@
         </div>
 
         <h2 class="section-title">لمحات من التطبيق</h2>
-        <p class="note">الصور من إصدار سابق. هذه نسخة تجربة خاصة بالمراجعة، وليست إصدار متجر أو اعتمادًا شرعيًا متخصصًا للأسانيد.</p>
+        <p class="note">صور من واجهات التطبيق. اضغط على أي صورة لعرضها بالحجم الكامل. هذه نسخة تجربة خاصة بالمراجعة، وليست إصدار متجر أو اعتمادًا شرعيًا متخصصًا للأسانيد.</p>
 
         <div class="screens">
-          <div class="phone">
-            <img src="home.jpg" alt="واجهة الرئيسية">
-          </div>
+          <figure class="phone">
+            <a href="screen-home-20261225.jpg" target="_blank" rel="noopener noreferrer"><img src="screen-home-20261225.jpg" width="928" height="2048" loading="lazy" alt="واجهة الرئيسية"></a>
+            <figcaption>الرئيسية</figcaption>
+          </figure>
 
-          <div class="phone">
-            <img src="tasbeeh.jpg" alt="واجهة التسبيح">
-          </div>
+          <figure class="phone">
+            <a href="screen-tasbih-20261225.jpg" target="_blank" rel="noopener noreferrer"><img src="screen-tasbih-20261225.jpg" width="928" height="2048" loading="lazy" alt="واجهة التسبيح"></a>
+            <figcaption>التسبيح</figcaption>
+          </figure>
+
+          <figure class="phone">
+            <a href="screen-favorites-20261225.jpg" target="_blank" rel="noopener noreferrer"><img src="screen-favorites-20261225.jpg" width="928" height="2048" loading="lazy" alt="واجهة المفضلة"></a>
+            <figcaption>المفضلة</figcaption>
+          </figure>
+
+          <figure class="phone">
+            <a href="screen-settings-20261225.jpg" target="_blank" rel="noopener noreferrer"><img src="screen-settings-20261225.jpg" width="928" height="2048" loading="lazy" alt="واجهة الإعدادات"></a>
+            <figcaption>الإعدادات</figcaption>
+          </figure>
         </div>
 
       </div>
