@@ -1,890 +1,890 @@
 {
   "package": "com.ahmed.islamic_daily",
-  "versionCode": 40,
-  "versionName": "0.40.0",
+  "versionCode": 41,
+  "versionName": "0.41.0",
   "size": 137262879,
-  "sha256": "623a741f52a6a3d234a6085b6a89ceb210593f11c5c858e98b22f137661a4048",
+  "sha256": "757af4f0869f73527823b64fc05ba2de4d3de6f2305ce31c5dee897d92d62702",
   "parts": [
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-001.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-002.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-003.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-004.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-005.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-006.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-007.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-008.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-009.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-010.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-011.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-012.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-013.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-014.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-015.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-016.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-017.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-018.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-019.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-020.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-021.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-022.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-023.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-024.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-025.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-026.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-027.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-028.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-029.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-030.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-031.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-032.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-033.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-034.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-035.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-036.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-037.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-038.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-039.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-040.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-041.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-042.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-043.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-044.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-045.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-046.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-047.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-048.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-049.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-050.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-051.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-052.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-053.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-054.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-055.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-056.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-057.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-058.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-059.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-060.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-061.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-062.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-063.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-064.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-065.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-066.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-067.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-068.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-069.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-070.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-071.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-072.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-073.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-074.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-075.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-076.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-077.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-078.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-079.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-080.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-081.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-082.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-083.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-084.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-085.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-086.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-087.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-088.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-089.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-090.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-091.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-092.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-093.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-094.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-095.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-096.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-097.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-098.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-099.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-100.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-101.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-102.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-103.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-104.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-105.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-106.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-107.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-108.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-109.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-110.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-111.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-112.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-113.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-114.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-115.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-116.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-117.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-118.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-119.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-120.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-121.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-122.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-123.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-124.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-125.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-126.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-127.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-128.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-129.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-130.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-131.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-132.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-133.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-134.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-135.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-136.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-137.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-138.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-139.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-140.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-141.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-142.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-143.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-144.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-145.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-146.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-147.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/40/rafiq-148.bin"
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-001.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-002.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-003.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-004.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-005.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-006.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-007.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-008.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-009.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-010.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-011.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-012.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-013.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-014.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-015.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-016.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-017.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-018.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-019.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-020.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-021.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-022.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-023.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-024.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-025.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-026.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-027.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-028.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-029.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-030.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-031.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-032.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-033.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-034.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-035.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-036.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-037.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-038.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-039.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-040.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-041.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-042.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-043.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-044.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-045.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-046.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-047.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-048.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-049.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-050.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-051.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-052.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-053.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-054.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-055.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-056.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-057.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-058.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-059.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-060.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-061.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-062.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-063.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-064.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-065.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-066.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-067.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-068.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-069.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-070.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-071.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-072.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-073.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-074.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-075.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-076.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-077.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-078.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-079.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-080.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-081.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-082.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-083.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-084.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-085.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-086.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-087.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-088.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-089.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-090.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-091.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-092.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-093.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-094.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-095.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-096.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-097.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-098.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-099.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-100.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-101.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-102.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-103.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-104.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-105.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-106.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-107.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-108.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-109.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-110.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-111.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-112.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-113.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-114.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-115.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-116.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-117.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-118.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-119.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-120.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-121.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-122.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-123.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-124.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-125.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-126.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-127.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-128.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-129.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-130.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-131.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-132.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-133.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-134.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-135.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-136.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-137.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-138.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-139.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-140.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-141.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-142.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-143.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-144.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-145.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-146.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-147.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/41/rafiq-148.bin"
   ],
   "partMetadata": [
     {
       "size": 1048576,
-      "sha256": "c972305aed20ea0591cd97f5f4978291c32f6c0021bdf62e3871166be078d045"
+      "sha256": "cab3d3aa9ce6127e723881d4282c13534d1e053c07ff14510b2e1806fd716e09"
     },
     {
       "size": 1048576,
-      "sha256": "eaab4d1c8bf58cca64b8783cab9154f22d4fa20edfc923fbd2263f1d8932fae8"
+      "sha256": "69a460b3c7b4dc7370cb96ec2731cf450a06d298e54ecde7277cf191422d6f17"
     },
     {
       "size": 1048576,
-      "sha256": "fde72a141f3e184d318a2ee893f548ee35ab4527ebb27331348fde4280ac4ff9"
+      "sha256": "7423be025c2932a6575f7516f2e4785b9e074958879443ee6a12a4bd43ba24ec"
     },
     {
       "size": 1048576,
-      "sha256": "a061ac3a3d978c0f6b98f9364dcf7242e11f69cb63705991e97bc9a9dfa6b4a8"
+      "sha256": "81e99c031d423df345b018ebad2847068b651db68aa1cba5dc0b7b87c118c7d3"
     },
     {
       "size": 1048576,
-      "sha256": "9cc0fdb513e961228571d6fb8cecc3e76cb53b474e3807f4096218c43d758d21"
+      "sha256": "064dd5a6e1f4ae1e0dc1684c3c9ee5e2ce4656cfcc2e0c38543c3b4e3fa8b0eb"
     },
     {
       "size": 1048576,
-      "sha256": "de1381e5f65a94727a8be88a5f76731418328a1041566dc136b25654cb7b8aa8"
+      "sha256": "934c1625b8b9bf2664df81a6f9d96ba221f5d907c79af656f217806661cf111f"
     },
     {
       "size": 1048576,
-      "sha256": "5b4747370803c54b4a2464ec1a766a9ad3bb59bc795619f3c4a7e87b736f76a6"
+      "sha256": "6877982558bd1ff40947eebec39510e0514c587d6929ebe48e39b2adf0db962e"
     },
     {
       "size": 1048576,
-      "sha256": "9fbe386c1113811568e5caea14295005900186518c8a14f3e9f3f1a377fc5164"
+      "sha256": "ffe44ff192fc53e1d208c07421e78df2cbb2ecfdabbcc1f2386d5540654ff1bd"
     },
     {
       "size": 1048576,
-      "sha256": "eeb9ffb31d2662ece121e5360eda319cb5f5f9d4b4cbf3cc544ed0cad58a8b84"
+      "sha256": "1865b15464261e12cac2e5b187151d94ad213d1e5354c7c15b7a376b57eee91c"
     },
     {
       "size": 65536,
       "sha256": "c5ca95f712230e0e67a90176e59a6511c9b3652096048be6dd2e6d093c1df27e",
-      "reuseOffset": 9371648
-    },
-    {
-      "size": 131072,
-      "sha256": "79c70500cb5ff85665850be3ebf51b0f05c30927eabc15ee8ddc0b4b9622d48b",
       "reuseOffset": 9437184
     },
     {
       "size": 131072,
+      "sha256": "79c70500cb5ff85665850be3ebf51b0f05c30927eabc15ee8ddc0b4b9622d48b",
+      "reuseOffset": 9502720
+    },
+    {
+      "size": 131072,
       "sha256": "17dfeb6a5f077bb4fb2d5a20a9c8e28f9029f23966ef4ee6609e52b8f9e1eeb8",
-      "reuseOffset": 9568256
+      "reuseOffset": 9633792
     },
     {
       "size": 81920,
       "sha256": "fe3c7e979194ec047e7a185ca18e64a618fd14136c60b996404a0996e4fa4e90",
-      "reuseOffset": 9699328
+      "reuseOffset": 9764864
     },
     {
       "size": 65536,
       "sha256": "9614b4c9281b939fb2ea0f2cf42ace684b5a930e051b7c7e65d125ba78024434",
-      "reuseOffset": 9781248
+      "reuseOffset": 9846784
     },
     {
       "size": 65536,
       "sha256": "3650936837b6f66c0afe5667343400341ca2620e9d12bf803240e870c8fd0e11",
-      "reuseOffset": 9846784
-    },
-    {
-      "size": 1048576,
-      "sha256": "3f0017ab4199c782d6ae3141b25d6a18740ff9280d79fb62ba2d30e7e1ba3e2d",
       "reuseOffset": 9912320
     },
     {
       "size": 1048576,
+      "sha256": "3f0017ab4199c782d6ae3141b25d6a18740ff9280d79fb62ba2d30e7e1ba3e2d",
+      "reuseOffset": 9977856
+    },
+    {
+      "size": 1048576,
       "sha256": "4be782ad2f57916121958a76ac2ba0a7dbd54488c327dd5f1c96aa8193e6a079",
-      "reuseOffset": 10960896
+      "reuseOffset": 11026432
     },
     {
       "size": 1048576,
       "sha256": "47aa3619cec8f8d16f5a0e1a693f6e9577690b33a0b018ea4d8acbb0d404319b",
-      "reuseOffset": 12009472
+      "reuseOffset": 12075008
     },
     {
       "size": 1048576,
       "sha256": "59271bc74c76bab8c86179e083482036529241ce9179d62ff38587f4aab73b50",
-      "reuseOffset": 13058048
+      "reuseOffset": 13123584
     },
     {
       "size": 1048576,
       "sha256": "7137138f3a5f5f82e63599776149b2c1992884e5c100de6380cd31988221263c",
-      "reuseOffset": 14106624
+      "reuseOffset": 14172160
     },
     {
       "size": 1048576,
       "sha256": "076cf2d16ad3370bbbee208c278e8b49815d5876960adb11b81ce98fcd9eed4f",
-      "reuseOffset": 15155200
+      "reuseOffset": 15220736
     },
     {
       "size": 1048576,
       "sha256": "c4d470c55e1677e0c56ccb1d7415fc072a54f6389cc24aaa163c63bf719c5c8d",
-      "reuseOffset": 16203776
+      "reuseOffset": 16269312
     },
     {
       "size": 1048576,
       "sha256": "94cb754b14f0be351f6ae7d06da3bad4bcea9221634e034c5f4ffaeb0817fba7",
-      "reuseOffset": 17252352
+      "reuseOffset": 17317888
     },
     {
       "size": 1048576,
       "sha256": "d90b8b40770f2fcf55033136c034e36b49135d709e3246a334f7f968373708aa",
-      "reuseOffset": 18300928
+      "reuseOffset": 18366464
     },
     {
       "size": 1048576,
       "sha256": "0d150ecb5133e80f098c122c4fc6ab99ad1707e99ed1f835ee4b71d330c3fe09",
-      "reuseOffset": 19349504
+      "reuseOffset": 19415040
     },
     {
       "size": 1048576,
       "sha256": "c24c2e2b3014bec02bd3ab19b1a9de4530a8be90480fa007d556967882810e63",
-      "reuseOffset": 20398080
+      "reuseOffset": 20463616
     },
     {
       "size": 1048576,
       "sha256": "8d79106b2b3f4e314913cd12616adafc7a28f2e3f3e232380a787089d4b59936",
-      "reuseOffset": 21446656
+      "reuseOffset": 21512192
     },
     {
       "size": 1048576,
       "sha256": "12457b40564bfde7040754e5ff3658aabd11aa761cb06ea0bc38f8d987bd1184",
-      "reuseOffset": 22495232
+      "reuseOffset": 22560768
     },
     {
       "size": 1048576,
       "sha256": "299816fbbb26cf7d7f531a6edd363380c509726c1d95fd31f0ddb4f20dbb09ed",
-      "reuseOffset": 23543808
+      "reuseOffset": 23609344
     },
     {
       "size": 1048576,
       "sha256": "64a86799a299b178e34ce3277d127c633789d3f1025735d30af6881f0fe76f00",
-      "reuseOffset": 24592384
+      "reuseOffset": 24657920
     },
     {
       "size": 1048576,
       "sha256": "b78829a83cc91a0b7c9a81ef609a497d61eb457d0cb701d5bde432fa6832d684",
-      "reuseOffset": 25640960
+      "reuseOffset": 25706496
     },
     {
       "size": 1048576,
       "sha256": "c594d325a28618f461665e8a63543921ff731ee21541673a3b100fad4029a721",
-      "reuseOffset": 26689536
+      "reuseOffset": 26755072
     },
     {
       "size": 1048576,
       "sha256": "ac21b05209b4177c0830a2b7b03e1b0a7a5b55eca9530fffae92937998e17d25",
-      "reuseOffset": 27738112
+      "reuseOffset": 27803648
     },
     {
       "size": 1048576,
       "sha256": "febb9e2d52d62610cc6a7d0747a1a7b7e9574b1ed9984b25f514a6b1f70eea5d",
-      "reuseOffset": 28786688
+      "reuseOffset": 28852224
     },
     {
       "size": 1048576,
       "sha256": "59e4d0b19fd17e61382ecb8cdbd7d435774d54b846d2e367bbeb7d9dba868ed2",
-      "reuseOffset": 29835264
+      "reuseOffset": 29900800
     },
     {
       "size": 1048576,
       "sha256": "81fa85c40bc86f163b2baa60d15883448f73a96e563541b6c36a73437f89d9c9",
-      "reuseOffset": 30883840
+      "reuseOffset": 30949376
     },
     {
       "size": 1048576,
       "sha256": "e184a722d5fa4b6ce6e8d915c3b626896ee12d0ac661d7a2233260e92674be78",
-      "reuseOffset": 31932416
+      "reuseOffset": 31997952
     },
     {
       "size": 1048576,
       "sha256": "360b47280a562d4ae3d8764b8671bfc7b5524573a3fe214aa38976b495c047e8",
-      "reuseOffset": 32980992
+      "reuseOffset": 33046528
     },
     {
       "size": 1048576,
       "sha256": "a74bf83363529ba2c10a4ea7ddac2b44400f20a61437832e268ebdc198d2b5c4",
-      "reuseOffset": 34029568
+      "reuseOffset": 34095104
     },
     {
       "size": 1048576,
       "sha256": "5f0e227472028b32e39c554c5d35ca1f4a84927ad2651ff853d9c8a934477193",
-      "reuseOffset": 35078144
+      "reuseOffset": 35143680
     },
     {
       "size": 1048576,
       "sha256": "896651b062b0314d8ed30946ee7e3180be1abed9190f2c0854c9a5a4adf28935",
-      "reuseOffset": 36126720
+      "reuseOffset": 36192256
     },
     {
       "size": 1048576,
       "sha256": "15a8094e2761b8c4efa0fca46e055b19dad40477a2be0d8746e3e3e7cc44b52d",
-      "reuseOffset": 37175296
+      "reuseOffset": 37240832
     },
     {
       "size": 1048576,
       "sha256": "d9b4eb24fe850092031c33dc4a2e4c677ade4a02e1686399ea0918c91574eed9",
-      "reuseOffset": 38223872
+      "reuseOffset": 38289408
     },
     {
       "size": 1048576,
       "sha256": "330b55bfcd79c6bf7ceb83063e49a43fd2f700376909d21615b16d3a5ea86585",
-      "reuseOffset": 39272448
+      "reuseOffset": 39337984
     },
     {
       "size": 1048576,
       "sha256": "d20c1d0475a8c7a44eaaee4ed07e2cb37b37022f05b6682d1247fc3dcb66a6ef",
-      "reuseOffset": 40321024
+      "reuseOffset": 40386560
     },
     {
       "size": 1048576,
       "sha256": "9b57a5d4667097ba55e8f87d622e992f3b3063bf516cebf525ac6710cd9511f6",
-      "reuseOffset": 41369600
+      "reuseOffset": 41435136
     },
     {
       "size": 1048576,
       "sha256": "3c8ce45e34dbb90ae692f7c95c325fc37a355d0aaebc429de8e24e5a5849842d",
-      "reuseOffset": 42418176
+      "reuseOffset": 42483712
     },
     {
       "size": 1048576,
       "sha256": "6677ea4de38ef5ca1722dc9ea4322190f0a1f38543e0678422bd3f690148de2e",
-      "reuseOffset": 43466752
+      "reuseOffset": 43532288
     },
     {
       "size": 1048576,
       "sha256": "72aaebcceb6e227cf790c4cd79ed5ecae2e31d46e24b8c794f41543f359184f9",
-      "reuseOffset": 44515328
+      "reuseOffset": 44580864
     },
     {
       "size": 1048576,
       "sha256": "06f1d6bb0d9d8f0ac4d7379e5c14383f3c462ec7596be031e0ed3465d30d4961",
-      "reuseOffset": 45563904
+      "reuseOffset": 45629440
     },
     {
       "size": 1048576,
       "sha256": "7592aa5da376949254d855e7d6506319196f5f31e32641e2628bd3b0cd1f018d",
-      "reuseOffset": 46612480
+      "reuseOffset": 46678016
     },
     {
       "size": 1048576,
       "sha256": "9255c1083479e4ea3a53443a41bc102f3fbc0157af3587510aee4cea8aeab8b6",
-      "reuseOffset": 47661056
+      "reuseOffset": 47726592
     },
     {
       "size": 1048576,
       "sha256": "bc2b35429c1c09daf51824442fc1bc18a934d7ddd056853273168042bf347a2b",
-      "reuseOffset": 48709632
+      "reuseOffset": 48775168
     },
     {
       "size": 1048576,
       "sha256": "a0b7a3b9755db87f38a6ec2e0e6ade03841b7d1a16b84c47ef9ff8e7713f934c",
-      "reuseOffset": 49758208
+      "reuseOffset": 49823744
     },
     {
       "size": 1048576,
       "sha256": "ebb029a231a64ffce8082890111780b662fa34ac7f40082dfe8f9ed54bf4c0cb",
-      "reuseOffset": 50806784
+      "reuseOffset": 50872320
     },
     {
       "size": 1048576,
       "sha256": "22323a84ae75c16431bb6a469c86b9324fd73c92eb0b5b877307c44bf97d9d80",
-      "reuseOffset": 51855360
+      "reuseOffset": 51920896
     },
     {
       "size": 1048576,
       "sha256": "bd32da7685823edfcf646b5a2c7973862842da1726d04b7adf339526768a3803",
-      "reuseOffset": 52903936
+      "reuseOffset": 52969472
     },
     {
       "size": 1048576,
       "sha256": "4aea540566f0dcd895b78d2925c0461f2d59de8b7eac72e479ebbc0004e2616f",
-      "reuseOffset": 53952512
+      "reuseOffset": 54018048
     },
     {
       "size": 1048576,
       "sha256": "fe64aa0e30138f8c75e67ad353843b64eeb2371b10d0d4f5d48367419801b243",
-      "reuseOffset": 55001088
+      "reuseOffset": 55066624
     },
     {
       "size": 1048576,
       "sha256": "5c22283cd99f637d4132a0b6414ab575073a1a7b0e1621a789a8c9e86956e042",
-      "reuseOffset": 56049664
+      "reuseOffset": 56115200
     },
     {
       "size": 1048576,
       "sha256": "e1946287086d6dc564098fd740b739ae29b3b3c6d8313b7ce55c3f5fc1b79423",
-      "reuseOffset": 57098240
+      "reuseOffset": 57163776
     },
     {
       "size": 1048576,
       "sha256": "30a48b4a944e1cbeeeb01828959390b9a5461ddd19a4936564fa2687732ce15d",
-      "reuseOffset": 58146816
+      "reuseOffset": 58212352
     },
     {
       "size": 1048576,
       "sha256": "dda485064c5ac26f5237898030953a7444686fb808e0049ecae44905ed4f8144",
-      "reuseOffset": 59195392
+      "reuseOffset": 59260928
     },
     {
       "size": 1048576,
       "sha256": "7c0c30fe9c748364e9b67b6a1ad4aa2dfaef017c0bda81801f3c555e71cb77e9",
-      "reuseOffset": 60243968
+      "reuseOffset": 60309504
     },
     {
       "size": 1048576,
       "sha256": "34c7f0b90266e4cd5212d4ba3222490c0bebc4a53ba64e06835128306575c3bb",
-      "reuseOffset": 61292544
+      "reuseOffset": 61358080
     },
     {
       "size": 1048576,
       "sha256": "acd02534a69c7926d220aebefc77b2c1593b707b85685b358d6b0ce887691c25",
-      "reuseOffset": 62341120
+      "reuseOffset": 62406656
     },
     {
       "size": 1048576,
       "sha256": "07a0c0e35aee8c1379269ec49464a7e40fe0e85b7edb5358cd519606957ef032",
-      "reuseOffset": 63389696
+      "reuseOffset": 63455232
     },
     {
       "size": 1048576,
       "sha256": "e4f15fddf0888926a10fc485346622acac310cd0a90be7b5efd0c440c02b27e8",
-      "reuseOffset": 64438272
+      "reuseOffset": 64503808
     },
     {
       "size": 1048576,
       "sha256": "32a247d185b64601610649e391fdb49759c1017db65b1dab9d530b9cf16837da",
-      "reuseOffset": 65486848
+      "reuseOffset": 65552384
     },
     {
       "size": 1048576,
       "sha256": "b9ecc63a6eba3423fd23185c7d1447660f27fb21b440ca279bbf43fa1d0c7921",
-      "reuseOffset": 66535424
+      "reuseOffset": 66600960
     },
     {
       "size": 1048576,
       "sha256": "d2c267e3c0da1392a294b1ef40e7f9559a01d7f229e3c4ab97900555f31682d7",
-      "reuseOffset": 67584000
+      "reuseOffset": 67649536
     },
     {
       "size": 1048576,
       "sha256": "f16eb20c499a99fc9c823056f8aaf9394154ceb95113f9594b33f64aedf2f724",
-      "reuseOffset": 68632576
+      "reuseOffset": 68698112
     },
     {
       "size": 1048576,
       "sha256": "f708c4c2f54502962505bed7678b001ba28a4bc3d25ec7855bcc85939ccf812a",
-      "reuseOffset": 69681152
+      "reuseOffset": 69746688
     },
     {
       "size": 1048576,
       "sha256": "4ba6ad55321278270c7b414098a4d6cc54ce467332cb4642b3774f74fed43023",
-      "reuseOffset": 70729728
+      "reuseOffset": 70795264
     },
     {
       "size": 1048576,
       "sha256": "45fda69492e886205b253df7501a4891deadfc0ea7a653edeb6f8a5fe6b2de2f",
-      "reuseOffset": 71778304
+      "reuseOffset": 71843840
     },
     {
       "size": 1048576,
       "sha256": "7b4ed55b0f5731cce8ba287786f1c12a4b92738a1cf68eece6c2a52aa8334859",
-      "reuseOffset": 72826880
+      "reuseOffset": 72892416
     },
     {
       "size": 1048576,
       "sha256": "0437c59e5e34d0f379d92b6a0e4c4d38ecd8a4608306660242d593aa61596e86",
-      "reuseOffset": 73875456
+      "reuseOffset": 73940992
     },
     {
       "size": 1048576,
       "sha256": "f3dedb66044159ac071e0d22cddd08d279b0c7477e810090f89a7278e7758949",
-      "reuseOffset": 74924032
+      "reuseOffset": 74989568
     },
     {
       "size": 1048576,
       "sha256": "2578149cd7c0b5868faa284aef41461a2c5f7c617861191e35217a7d220290b1",
-      "reuseOffset": 75972608
+      "reuseOffset": 76038144
     },
     {
       "size": 1048576,
       "sha256": "27e6eb510139e20f7e23599fc1192e02be820a5a2230cb7fd8c5741f508118de",
-      "reuseOffset": 77021184
+      "reuseOffset": 77086720
     },
     {
       "size": 1048576,
       "sha256": "c772b0a887e5ede2a94bc167b11a39db095a867a2a9b375d5046c6fed3fe90f1",
-      "reuseOffset": 78069760
+      "reuseOffset": 78135296
     },
     {
       "size": 1048576,
       "sha256": "0d598102ebb798840ab62ad591103e87a0eaf5c7a08f385296bace56a187c736",
-      "reuseOffset": 79118336
+      "reuseOffset": 79183872
     },
     {
       "size": 1048576,
       "sha256": "a6655af25afa1a69fd8ca1196f8674494562d461517eb7d698d277fc217c27b3",
-      "reuseOffset": 80166912
+      "reuseOffset": 80232448
     },
     {
       "size": 1048576,
       "sha256": "aedb7967cb7a26935374e8ff3b63e34abb4ecfd77910cabb77aa378d21b4cfce",
-      "reuseOffset": 81215488
+      "reuseOffset": 81281024
     },
     {
       "size": 1048576,
       "sha256": "ac5e09ca02fa6d19f7e3a92045f89c4ee00835afe6bdad22b69046a5a912abb7",
-      "reuseOffset": 82264064
+      "reuseOffset": 82329600
     },
     {
       "size": 1048576,
       "sha256": "23c34a0b5fae7c608bc03a8609436324c4ec3fb5474af57838e5db1141b838ce",
-      "reuseOffset": 83312640
+      "reuseOffset": 83378176
     },
     {
       "size": 1048576,
       "sha256": "e37d1aba6de8cec83816c1fd6eb7e96c5edb4a0f69f63d43220e9cdaaed60248",
-      "reuseOffset": 84361216
+      "reuseOffset": 84426752
     },
     {
       "size": 1048576,
       "sha256": "85807988503a9f9ee5066f682ece47451b78fd4bee418efa49b4b9e6e59a5d23",
-      "reuseOffset": 85409792
+      "reuseOffset": 85475328
     },
     {
       "size": 1048576,
       "sha256": "d6be5fda794f67f911d4bb973e864bed5446f58a041873f3786a68a6499d2d8b",
-      "reuseOffset": 86458368
+      "reuseOffset": 86523904
     },
     {
       "size": 1048576,
       "sha256": "53e98b0860b57c00637c48af2302577e50db5c22765b93b0c69541fd19c150ef",
-      "reuseOffset": 87506944
+      "reuseOffset": 87572480
     },
     {
       "size": 1048576,
       "sha256": "a026187ddbeb7f06d27f7f3989b4316bf38fec6205f85ddffd216a12c7f4f33c",
-      "reuseOffset": 88555520
+      "reuseOffset": 88621056
     },
     {
       "size": 1048576,
       "sha256": "de3012a7afc78195b8f224ae369bf31cf684b4c32489e019f8f071b8b0080837",
-      "reuseOffset": 89604096
+      "reuseOffset": 89669632
     },
     {
       "size": 1048576,
       "sha256": "f76660301b30e2c6db5fba4e63d9ccdc01349ca89859b505c3da90f7f15eb6b9",
-      "reuseOffset": 90652672
+      "reuseOffset": 90718208
     },
     {
       "size": 1048576,
       "sha256": "402d8ea2469bc765dec692983a1d95a1aa4e23d2373ace0a000062b41428a19f",
-      "reuseOffset": 91701248
+      "reuseOffset": 91766784
     },
     {
       "size": 1048576,
       "sha256": "edb86f22956be13e60b489bfcac9b2ee27ee13b1db484418ee3f7bc2244e3e77",
-      "reuseOffset": 92749824
+      "reuseOffset": 92815360
     },
     {
       "size": 1048576,
       "sha256": "8d724b5934fc4bb803810e4b7ce9341790baccb687b925a121ff2fc1324e426f",
-      "reuseOffset": 93798400
+      "reuseOffset": 93863936
     },
     {
       "size": 1048576,
       "sha256": "7e87584eadf0f6d66625c17ce8633ab9e219cb6543c8302029e2aadbe2d9c5d8",
-      "reuseOffset": 94846976
+      "reuseOffset": 94912512
     },
     {
       "size": 1048576,
       "sha256": "3c385c2a5d9c4425b01acf6b6ace387e36f29b628fe1dd356a71f38bef93829f",
-      "reuseOffset": 95895552
+      "reuseOffset": 95961088
     },
     {
       "size": 1048576,
       "sha256": "a8de8b9b51a03ad07e48856950e1fe665acd031b352027d63851d7de313838a1",
-      "reuseOffset": 96944128
+      "reuseOffset": 97009664
     },
     {
       "size": 1048576,
       "sha256": "580c6423795c7f96f728882672712760de2ac8e812e984d5eb1021f50ee32a0b",
-      "reuseOffset": 97992704
+      "reuseOffset": 98058240
     },
     {
       "size": 1048576,
       "sha256": "325a6a38a7fbd4a3521c6bc18ce32ccdb2ee2e437cfdc39fad40f9b5a2b57d1c",
-      "reuseOffset": 99041280
+      "reuseOffset": 99106816
     },
     {
       "size": 1048576,
       "sha256": "e8d15b373b185551934f9e34aff7a20b5626db280c859267195899d16633de57",
-      "reuseOffset": 100089856
+      "reuseOffset": 100155392
     },
     {
       "size": 1048576,
       "sha256": "9a46dfad46eccaaf456774e3d6a479761e98989624fa692032030c28778b69cb",
-      "reuseOffset": 101138432
+      "reuseOffset": 101203968
     },
     {
       "size": 1048576,
       "sha256": "2fd56c3f8a84a6c54dc17d45adfea7b427ebeac50203c0418eeb7bd8f5df41d2",
-      "reuseOffset": 102187008
+      "reuseOffset": 102252544
     },
     {
       "size": 1048576,
       "sha256": "d4a3eb919c032aa34c304c70f399091a57207f1163f2edf06917abc7351695e1",
-      "reuseOffset": 103235584
+      "reuseOffset": 103301120
     },
     {
       "size": 1048576,
       "sha256": "bb666fb97a323a4d293f10af3b01b17cb99b69a4f642d54575a3ca22d13e5986",
-      "reuseOffset": 104284160
+      "reuseOffset": 104349696
     },
     {
       "size": 1048576,
       "sha256": "8e64ff6f2b73ec8e72dfba60578dd6fad1e6e3c14fff2b67a6cc90c90bdf7998",
-      "reuseOffset": 105332736
+      "reuseOffset": 105398272
     },
     {
       "size": 1048576,
       "sha256": "0f65afa17d8c700665883ae71f95ebebd41b9c1168cdaccafe903d547ea25647",
-      "reuseOffset": 106381312
+      "reuseOffset": 106446848
     },
     {
       "size": 1048576,
       "sha256": "ab289dea03b319799214ee2d6a8378f3995153096e98438492d2ad5888dc9207",
-      "reuseOffset": 107429888
+      "reuseOffset": 107495424
     },
     {
       "size": 1048576,
       "sha256": "ac051a289ab1b8f1fdee11faa7c34a7a41addcb8af3419f07d6bbb90f14501a5",
-      "reuseOffset": 108478464
+      "reuseOffset": 108544000
     },
     {
       "size": 1048576,
       "sha256": "d81b69301ca2c03fd2b4453c982c05165792bb4cfe1b027826f32d3cc54c652a",
-      "reuseOffset": 109527040
+      "reuseOffset": 109592576
     },
     {
       "size": 1048576,
       "sha256": "e7006cfb7820b5a856136ca06ccd3477eef7da3f0ce0cb56ee547676488ea2fc",
-      "reuseOffset": 110575616
+      "reuseOffset": 110641152
     },
     {
       "size": 1048576,
       "sha256": "b2c0c2a25af8e3b6a54cfa5dfaf05f13b6d1ebf329e4ef63f6324eca920a64ce",
-      "reuseOffset": 111624192
+      "reuseOffset": 111689728
     },
     {
       "size": 1048576,
       "sha256": "24342e37355f512aa26ea8e4e71b8dbca5660cdd52098b2c7b1744cb028a3071",
-      "reuseOffset": 112672768
+      "reuseOffset": 112738304
     },
     {
       "size": 1048576,
       "sha256": "7df64db3f7fc65051ee64b630e99c8a3d2a6bbe66bd4d5c94fcc957705fd5779",
-      "reuseOffset": 113721344
+      "reuseOffset": 113786880
     },
     {
       "size": 1048576,
       "sha256": "35ba6e36a951335e73b4420e4b8a7d11e86123e020eb73b17e830d4692fd019b",
-      "reuseOffset": 114769920
+      "reuseOffset": 114835456
     },
     {
       "size": 1048576,
       "sha256": "4ab938b99436d24c4beb08c80925d1df9b3485bda9642ab3c0dd532f62d5e27c",
-      "reuseOffset": 115818496
+      "reuseOffset": 115884032
     },
     {
       "size": 1048576,
       "sha256": "da58d1055e7673dd6deb4274c724f20ee8461971249d7de9f7b4d50744bf852f",
-      "reuseOffset": 116867072
+      "reuseOffset": 116932608
     },
     {
       "size": 1048576,
       "sha256": "391548efcbb5ab96a8c8804b07c8de2d2986bd21a72ecd1e2ee485c060d2c0a5",
-      "reuseOffset": 117915648
+      "reuseOffset": 117981184
     },
     {
       "size": 1048576,
       "sha256": "d1e0007bd7ee21689db8771cdc25f488cd99d87724fa4c835b77fc4c63fbbc58",
-      "reuseOffset": 118964224
+      "reuseOffset": 119029760
     },
     {
       "size": 1048576,
       "sha256": "37f32dac1b441062dcbf55aca1afb5d752cf0780dcdcaf884bef65c7e2f657d0",
-      "reuseOffset": 120012800
+      "reuseOffset": 120078336
     },
     {
       "size": 1048576,
       "sha256": "bb0591afa38721eb36e8510d4652592dbcf9e4b5c26252f2eda3747cad3e9550",
-      "reuseOffset": 121061376
+      "reuseOffset": 121126912
     },
     {
       "size": 1048576,
       "sha256": "853530a22dc3460bfbc02d77cbdb00343cfc129d372ad56781f1c6f50bb1b60f",
-      "reuseOffset": 122109952
+      "reuseOffset": 122175488
     },
     {
       "size": 1048576,
       "sha256": "c23776f23859bf87b5401527795cac653096fd0ce5737f0a3c5a128afbc5ecd0",
-      "reuseOffset": 123158528
+      "reuseOffset": 123224064
     },
     {
       "size": 1048576,
       "sha256": "9886ac7059ba2454eb2a12bbcdcfd993b48ff2c9f48c1f78258af0f16513bc80",
-      "reuseOffset": 124207104
+      "reuseOffset": 124272640
     },
     {
       "size": 1048576,
       "sha256": "da7316c870c14e7823ca356a0a19b88dfbf81d7642fff06f724dcfa12497728c",
-      "reuseOffset": 125255680
+      "reuseOffset": 125321216
     },
     {
       "size": 1048576,
       "sha256": "d5ab0529726fed83f0aad0cdb49196a8736896495bbedfdec374bf78535a3339",
-      "reuseOffset": 126304256
+      "reuseOffset": 126369792
     },
     {
       "size": 1048576,
       "sha256": "d8647ef058ced8107b691cc6228c639a920334e4196456538e6644917074a593",
-      "reuseOffset": 127352832
+      "reuseOffset": 127418368
     },
     {
       "size": 1048576,
-      "sha256": "90b94c546fb55653b0474d86549e7a199580a035b5de3f071fce75497604cda1"
+      "sha256": "fd50daee7286a182715cc4f85f84d3c6dfba605fcf762a5b2060e565ffd1d44d"
     },
     {
       "size": 160,
       "sha256": "65519d4ed4566620505542f2a0f7a7c61f0b241a6e505df41dcbc6f0e047f7f3",
-      "reuseOffset": 129449824
+      "reuseOffset": 129515520
     },
     {
       "size": 64,
       "sha256": "f1879832ba713d28371f2e74bf7c6c0eadbffebee5e326f74bbd11e49b808d48",
-      "reuseOffset": 129449984
+      "reuseOffset": 129515680
     },
     {
       "size": 28,
       "sha256": "4d84e40ae1a9ddd5a48246f6966eb1d4d3606468663befeadf7b2570405db81a",
-      "reuseOffset": 129450048
+      "reuseOffset": 129515744
     },
     {
       "size": 72,
       "sha256": "469de082093e8ef5f75a0ce4efc1bf530e59a6eb52d676973e1faaa53721a46a",
-      "reuseOffset": 129450076
+      "reuseOffset": 129515772
     },
     {
       "size": 88,
       "sha256": "b48bce6d76117abf8d03c50e4f42019544ea3ac4ab56d342b6bbad459f036d30",
-      "reuseOffset": 129450148
+      "reuseOffset": 129515844
     },
     {
       "size": 832,
       "sha256": "e73dbf4618962b0ea6ee59532f96c98bcaa33e0b3891da0c5c064c0e9b67e5cb",
-      "reuseOffset": 129450236
+      "reuseOffset": 129515932
     },
     {
       "size": 76,
       "sha256": "fc633eef8a5761ab656a2bb0454dbbc4033cdd4b495284c64154ac4a302e5bb5",
-      "reuseOffset": 129451068
+      "reuseOffset": 129516764
     },
     {
       "size": 108,
       "sha256": "c29d98469f99f49118e3c0431962fcf68f9c250780c26778ba848a9303593121",
-      "reuseOffset": 129451144
+      "reuseOffset": 129516840
     },
     {
       "size": 568,
       "sha256": "47933357bf232015ea9f8784c5bd2b5616be0cfd92ca0c835659055041e4b493",
-      "reuseOffset": 129451252
+      "reuseOffset": 129516948
     },
     {
       "size": 296,
       "sha256": "e13e3e312e4ebfc9edde51cd9625cca34ed2fe2a0d499b5030fca155c877d3e8",
-      "reuseOffset": 129451820
+      "reuseOffset": 129517516
     },
     {
       "size": 728,
       "sha256": "c4cace3e78cb3373f2a0005b8de61cd66ce24eeeef2b93ddf551d3bbf191f5ca",
-      "reuseOffset": 129452116
+      "reuseOffset": 129517812
     },
     {
       "size": 1048576,
       "sha256": "fa97c63d440d52fd3d535adc4172c59745f05851b00345ae56dd712e82838ed1",
-      "reuseOffset": 129452844
+      "reuseOffset": 129518540
     },
     {
       "size": 1048576,
       "sha256": "af3e29d35a3de997fb3f56ac103c695803823845493aa34eeb37c8960f17c98d",
-      "reuseOffset": 130501420
+      "reuseOffset": 130567116
     },
     {
       "size": 1048576,
       "sha256": "67d5360a7a464668e5c1493cc0d0e854eacd66d2363361aebba8918eeb443507",
-      "reuseOffset": 131549996
+      "reuseOffset": 131615692
     },
     {
       "size": 1048576,
       "sha256": "7d43e5faf2653d9295f3bcaaf93215e36fff2b133e6328ae2a0a188da8cffdd5",
-      "reuseOffset": 132598572
+      "reuseOffset": 132664268
     },
     {
       "size": 1048576,
       "sha256": "bddd568fa283519fbd9c224ffc08d96eea2bd90ae410b1088d6792c082f1dcc6",
-      "reuseOffset": 133647148
+      "reuseOffset": 133712844
     },
     {
       "size": 1048576,
       "sha256": "5f6482f7fce47bfc6bd831dc7d063a67dfbda09967575f2e1854bb089ca6c0b0",
-      "reuseOffset": 134695724
+      "reuseOffset": 134761420
     },
     {
       "size": 1048576,
       "sha256": "14cebe55a55019d7fe7947c20f0a68b2b85d76e85f4618bd5641d827da68bfae",
-      "reuseOffset": 135744300
+      "reuseOffset": 135809996
     },
     {
       "size": 404307,
-      "sha256": "bbd17627858bb245f306acd342f1e7d82038953994cdfe4f0e1c831e60318fc2"
+      "sha256": "c7dc1343d2c397cc6e4e9ed6a396e37c90f7c683dda96aa21d1e49b1b078450b"
     }
   ],
-  "notes": "سجل محلي لمحاولات التنبيه المجدول للذكر والورد والاختبارات، يوضح وقت الموعد والاستلام ونتيجة طلب الإشعار، مع خيار المسح.",
-  "reuseFromCode": 39
+  "notes": "استكمال الأجزاء السليمة عند انقطاع التحميل، وتحسين تقسيم التحديثات دون إعادة تحميل المصحف والملفات الثابتة قدر الإمكان.",
+  "reuseFromCode": 40
 }
