@@ -1,0 +1,58 @@
+name: Publish signed Noor download
+on:
+  push:
+    branches: [noor-download-0.61.0]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Reassemble exactly the public signed APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import urllib.request,json,hashlib,concurrent.futures,os
+          base="https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/"
+          commit="22df279392cb64432d5332aaeb46172bb30f5713"
+          m=json.load(urllib.request.urlopen(base+commit+"/update.json",timeout=45))
+          expected="f658f38ab165860112b562628f06f18cacb11451fa91901828efb3ba517dcaa1"
+          assert m["package"]=="com.ahmed.islamic_daily" and m["versionCode"]==61 and m["versionName"]=="0.61.0" and m["size"]==141379550 and m["sha256"]==expected
+          assert len(m["parts"])==len(m["partMetadata"])==140
+          def part(i):
+              url=m["parts"][i]
+              prefix=base+"rafiq-updates/"
+              assert url.startswith(prefix) and url[len(prefix):].startswith("releases/61/")
+              url=base+commit+"/"+url[len(prefix):]
+              data=urllib.request.urlopen(url,timeout=60).read()
+              meta=m["partMetadata"][i]
+              assert len(data)==meta["size"] and hashlib.sha256(data).hexdigest()==meta["sha256"]
+              return data
+          with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
+              with open("Noor-Yawmuk-0.61.0.apk","wb") as f:
+                  for data in pool.map(part,range(140)):f.write(data)
+          with open("Noor-Yawmuk-0.61.0.apk","rb") as f:
+              assert hashlib.file_digest(f,"sha256").hexdigest()==expected
+          assert os.stat("Noor-Yawmuk-0.61.0.apk").st_size==141379550
+          PY
+          apksigner="$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)"
+          "$apksigner" verify --verbose --print-certs Noor-Yawmuk-0.61.0.apk | tee signer.txt
+          grep -qi '198365045bcfa4b52018e0adacfee3bebd7fbf690956f00cdcc86c7a65299bc7' signer.txt
+      - name: Publish standalone direct download without changing Hisn latest
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          test "$(gh api repos/$GH_REPO/releases/latest --jq .tag_name)" = v1.0.21
+          if gh release view noor-v0.61.0 >/dev/null 2>&1; then
+            echo "Existing release; checking exact asset rather than overwriting."
+          else
+            gh release create noor-v0.61.0 Noor-Yawmuk-0.61.0.apk --target 22df279392cb64432d5332aaeb46172bb30f5713 --title "نور يومك 0.61.0 (نسخة تجريبية)" --notes "ملف أندرويد الموقّع نفسه من قناة التحديثات، إصدار 61. التطبيق مستقل عن حصّن يومك." --prerelease --latest=false
+          fi
+          mkdir -p verified
+          gh release download noor-v0.61.0 --pattern Noor-Yawmuk-0.61.0.apk --dir verified
+          echo 'f658f38ab165860112b562628f06f18cacb11451fa91901828efb3ba517dcaa1  verified/Noor-Yawmuk-0.61.0.apk' | sha256sum -c -
+          test "$(gh api repos/$GH_REPO/releases/latest --jq .tag_name)" = v1.0.21
