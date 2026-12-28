@@ -1,0 +1,65 @@
+name: Publish Hisn Yawmak 1.0.21
+on:
+  push:
+    branches:
+      - release-1.0.21
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      EXPECTED_MAIN: a8368ff2b0072b9ecf420f02ca4b0350aa162b97
+      APK_SHA: 39b25f81b09902c6bd47004f6de40d62c5e5ecaf31cbc2ed77afad82dfab4b3e
+    steps:
+      - name: Fetch immutable staging and verified public base
+        run: |
+          set -euo pipefail
+          git clone --depth 1 --branch release-1.0.21 "https://github.com/${GITHUB_REPOSITORY}.git" release-checkout
+          test "$(git -C release-checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          curl -fsSL --retry 3 --max-time 180 "https://github.com/${GITHUB_REPOSITORY}/releases/download/v1.0.20/Hisn-Yawmak-1.0.20%2B20.apk" -o base.apk
+          echo 'ae202259e5bf17c96874b99387a287475ff98ca3e97dfd3df256052d6bf496b5  base.apk' | sha256sum --check
+          python3 release-checkout/reconstruct.py base.apk release-checkout 'Hisn-Yawmak-1.0.21+21.apk'
+          echo "$APK_SHA  Hisn-Yawmak-1.0.21+21.apk" | sha256sum --check
+      - name: Create exact two-file website commit and release
+        run: |
+          set -euo pipefail
+          gh auth setup-git
+          git clone --depth 1 --branch main "https://github.com/${GITHUB_REPOSITORY}.git" website
+          test "$(git -C website rev-parse HEAD)" = "$EXPECTED_MAIN"
+          if gh release view v1.0.21 --repo "$GH_REPO" >/dev/null 2>&1; then
+            echo 'Release already exists; refusing to replace it.'
+            exit 1
+          fi
+          set +e
+          git -C website ls-remote --exit-code origin refs/tags/v1.0.21
+          tag_status=$?
+          set -e
+          test "$tag_status" = 2
+          python3 - <<'PY'
+          from pathlib import Path
+          old = Path('website/index.html').read_text(encoding='utf-8')
+          wanted = old.replace('/v1.0.20/','/v1.0.21/').replace('1.0.20%2B20.apk','1.0.21%2B21.apk').replace('Hisn-Yawmak-1.0.20.apk','Hisn-Yawmak-1.0.21.apk').replace('>1.0.20<','>1.0.21<').replace('70.5 MB','69.9 MB')
+          assert wanted != old and wanted == Path('release-checkout/index.html').read_text(encoding='utf-8')
+          PY
+          cp 'Hisn-Yawmak-1.0.21+21.apk' website/app-release.apk
+          cp release-checkout/index.html website/index.html
+          git -C website config user.name 'github-actions[bot]'
+          git -C website config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C website add app-release.apk index.html
+          test "$(git -C website diff --cached --name-only | sort | paste -sd, -)" = 'app-release.apk,index.html'
+          git -C website commit -m 'Release 1.0.21: align reviewed footnotes in RTL and LTR'
+          commit="$(git -C website rev-parse HEAD)"
+          test "$(git -C website ls-remote origin refs/heads/main | cut -f1)" = "$EXPECTED_MAIN"
+          git -C website push origin "$commit:refs/tags/v1.0.21"
+          gh release create v1.0.21 'Hisn-Yawmak-1.0.21+21.apk' --repo "$GH_REPO" --verify-tag --title 'حصّن يومك 1.0.21 (نسخة تجريبية)' --notes 'إصلاح قص شارة الهامش وفصلها عن التفاف النص. 50 اختبارًا موجهًا ناجحًا، بينها 12 اختبارًا للبطاقات الفعلية بالعربية والإنجليزية عند عرض 320 وتكبير 200٪. حافظ على بياناتك بالترقية فوق النسخة السابقة.' --latest
+          mkdir verified-download
+          gh release download v1.0.21 --repo "$GH_REPO" --pattern 'Hisn-Yawmak-1.0.21+21.apk' --dir verified-download
+          echo "$APK_SHA  verified-download/Hisn-Yawmak-1.0.21+21.apk" | sha256sum --check
+          test "$(git -C website ls-remote origin refs/heads/main | cut -f1)" = "$EXPECTED_MAIN"
+          git -C website push origin "$commit:refs/heads/main"
+          test "$(git -C website ls-remote origin refs/heads/main | cut -f1)" = "$commit"
+          echo "Published verified release and main commit: $commit"
