@@ -1,0 +1,65 @@
+name: Publish signed Noor download
+on:
+  push:
+    branches: [noor-download-0.75.0]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Reassemble exactly the public signed APK
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import urllib.request,urllib.error,json,hashlib,concurrent.futures,os,time
+          base="https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/"
+          commit="19c4c3a214225f9f1c5fc8c129da326c0a29c249"
+          def fetch(url):
+              for attempt in range(5):
+                  try:
+                      with urllib.request.urlopen(url,timeout=60) as r: return r.read()
+                  except (OSError,urllib.error.URLError):
+                      if attempt==4: raise
+                      time.sleep(2**attempt)
+          m=json.loads(fetch(base+commit+"/update.json"))
+          expected="b687224fc7035886b5b844b18cfee6e3c414eb81f9468d4e820105f03262c30a"
+          assert m["package"]=="com.ahmed.islamic_daily" and m["versionCode"]==75 and m["versionName"]=="0.75.0" and m["size"]==143177976 and m["sha256"]==expected
+          assert len(m["parts"])==len(m["partMetadata"])==141
+          def part(i):
+              url=m["parts"][i]
+              prefix=base+"rafiq-updates/"
+              assert url.startswith(prefix) and url[len(prefix):].startswith("releases/75/")
+              url=base+commit+"/"+url[len(prefix):]
+              data=fetch(url)
+              meta=m["partMetadata"][i]
+              assert len(data)==meta["size"] and hashlib.sha256(data).hexdigest()==meta["sha256"]
+              return data
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+              with open("Noor-Yawmuk-0.75.0.apk","wb") as f:
+                  for data in pool.map(part,range(141)):f.write(data)
+          with open("Noor-Yawmuk-0.75.0.apk","rb") as f:
+              assert hashlib.file_digest(f,"sha256").hexdigest()==expected
+          assert os.stat("Noor-Yawmuk-0.75.0.apk").st_size==143177976
+          PY
+          apksigner="$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)"
+          "$apksigner" verify --verbose --print-certs Noor-Yawmuk-0.75.0.apk | tee signer.txt
+          grep -qi '198365045bcfa4b52018e0adacfee3bebd7fbf690956f00cdcc86c7a65299bc7' signer.txt
+      - name: Publish standalone direct download without changing Hisn latest
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          test "$(gh api repos/$GH_REPO/releases/latest --jq .tag_name)" = v1.0.22
+          if gh release view noor-v0.75.0 >/dev/null 2>&1; then
+            echo "Existing release; checking exact asset rather than overwriting."
+          else
+            gh release create noor-v0.75.0 Noor-Yawmuk-0.75.0.apk --target 19c4c3a214225f9f1c5fc8c129da326c0a29c249 --title "نور يومك 0.75.0 (نسخة تجريبية)" --notes "ملف أندرويد الموقّع نفسه من قناة التحديثات، إصدار 75: تنبيه ما قبل الأذان ومؤقت الوقت المنقضي. التطبيق مستقل عن حصّن يومك." --prerelease --latest=false
+          fi
+          mkdir -p verified
+          gh release download noor-v0.75.0 --pattern Noor-Yawmuk-0.75.0.apk --dir verified
+          echo 'b687224fc7035886b5b844b18cfee6e3c414eb81f9468d4e820105f03262c30a  verified/Noor-Yawmuk-0.75.0.apk' | sha256sum -c -
+          test "$(gh api repos/$GH_REPO/releases/latest --jq .tag_name)" = v1.0.22
