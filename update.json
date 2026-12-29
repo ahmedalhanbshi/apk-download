@@ -1,177 +1,171 @@
 {
   "package": "com.ahmed.islamic_daily",
-  "versionCode": 80,
-  "versionName": "0.80.0",
-  "size": 190552746,
-  "sha256": "4a76fa6c1d82be949469d5eb1aaefc9bc103c76d00120e27d9a0f5078a284288",
+  "versionCode": 81,
+  "versionName": "0.81.0",
+  "size": 188220670,
+  "sha256": "3e8263bab37938c47fd48c088401f0d90d14ffb0ba58272628e9e599a4bab914",
   "parts": [
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-001.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-002.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-003.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-004.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-005.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-006.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-007.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-008.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-009.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-010.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-011.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-012.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-013.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-014.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-015.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-016.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-017.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-018.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-019.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-020.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-021.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-022.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-023.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-024.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-025.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-026.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-027.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-028.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-029.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-030.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-031.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-032.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-033.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-034.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-035.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-036.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-037.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-038.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-039.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-040.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-041.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-042.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-043.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-044.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-045.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-046.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-047.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-048.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-049.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-050.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-051.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-052.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-053.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-054.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-055.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-056.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-057.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-058.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-059.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-060.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-061.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-062.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-063.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-064.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-065.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-066.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-067.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-068.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-069.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-070.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-071.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-072.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-073.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-074.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-075.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-076.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-077.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-078.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-079.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-080.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-081.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-082.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-083.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-084.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-085.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-086.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-087.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-088.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-089.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-090.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-091.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-092.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-093.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-094.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-095.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-096.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-097.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-098.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-099.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-100.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-101.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-102.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-103.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-104.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-105.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-106.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-107.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-108.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-109.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-110.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-111.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-112.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-113.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-114.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-115.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-116.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-117.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-118.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-119.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-120.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-121.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-122.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-123.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-124.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-125.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-126.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-127.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-128.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-129.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-130.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-131.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-132.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-133.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-134.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-135.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-136.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-137.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-138.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-139.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-140.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-141.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-142.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-143.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-144.bin",
-    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/80/rafiq-145.bin"
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-001.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-002.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-003.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-004.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-005.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-006.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-007.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-008.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-009.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-010.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-011.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-012.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-013.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-014.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-015.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-016.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-017.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-018.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-019.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-020.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-021.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-022.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-023.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-024.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-025.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-026.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-027.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-028.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-029.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-030.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-031.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-032.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-033.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-034.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-035.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-036.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-037.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-038.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-039.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-040.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-041.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-042.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-043.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-044.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-045.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-046.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-047.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-048.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-049.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-050.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-051.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-052.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-053.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-054.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-055.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-056.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-057.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-058.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-059.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-060.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-061.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-062.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-063.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-064.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-065.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-066.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-067.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-068.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-069.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-070.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-071.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-072.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-073.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-074.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-075.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-076.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-077.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-078.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-079.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-080.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-081.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-082.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-083.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-084.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-085.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-086.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-087.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-088.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-089.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-090.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-091.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-092.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-093.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-094.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-095.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-096.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-097.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-098.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-099.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-100.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-101.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-102.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-103.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-104.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-105.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-106.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-107.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-108.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-109.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-110.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-111.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-112.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-113.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-114.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-115.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-116.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-117.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-118.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-119.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-120.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-121.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-122.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-123.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-124.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-125.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-126.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-127.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-128.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-129.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-130.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-131.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-132.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-133.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-134.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-135.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-136.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-137.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-138.bin",
+    "https://raw.githubusercontent.com/ahmedalhanbshi/apk-download/rafiq-updates/releases/81/rafiq-139.bin"
   ],
   "partMetadata": [
     {
-      "size": 511,
-      "sha256": "516685214e0ba47a3722ef41aa66b33ab870a33e72e259b7f3f0182e5fb7722e"
+      "size": 584,
+      "sha256": "d71431cf52bd28aded68b3093e26e5cbbab7873ab3591a268c1246dd894e2cfb"
     },
     {
       "size": 1,
       "sha256": "f3df1f9c358ae8eceb8fce7c00614288d113ad55315f4ebb909774a7daadfc84",
-      "reuseOffset": 504
+      "reuseOffset": 511
     },
     {
       "size": 4194304,
-      "sha256": "2640a36c6e01ad3b2213d785903684935d7664bac9a5408d7d00ffd3ceacd09f"
+      "sha256": "506a0fed5f73b834c752386975be91ac30b4273ed889177382c0d52148d194c8"
     },
     {
       "size": 4194304,
-      "sha256": "255626d598586f84f0bfc978a6500ccec1a081584b82e4366b474f22a001cf81"
+      "sha256": "42f3d80a767258c5f76496852cbb190fc287c15c98420d0b9226c2ace988953e"
     },
     {
-      "size": 1867264,
-      "sha256": "e5a4c9a1462f7ceed07b44b19869dd290424295edb69d3c7481a4df72c3c55f0"
+      "size": 1867191,
+      "sha256": "b933408ee3914026e18dec7e92c48561002763175aeb31cfe8693b0a95e7dfda"
     },
     {
       "size": 688128,
@@ -230,15 +224,15 @@
     },
     {
       "size": 4194304,
-      "sha256": "9d0178e9cdeccb41261aff07058ccc76557412dbe449c58668afe0982574ac76"
+      "sha256": "30e91e63bcad56cbdba9ba525b20639f1a63ee082eab6e159946c202ad9489e2"
     },
     {
       "size": 4194304,
-      "sha256": "1822ff546528bbdf131ab863789a1e317d59869eeeee0e076b8287d071f62038"
+      "sha256": "67db66f1098b8f93b04f8a9dcedee5f8e4ca07dd7b12d13ffe7334af9fd991be"
     },
     {
       "size": 4194304,
-      "sha256": "84300afe37abe71a0b1f84b7a5cf7920b75e819fd84b9bf339dd841f14afa6d6"
+      "sha256": "d97d2ba81385c15d715bc5a9448a208c1f1390c6e578c5b04e915d354a6b63a0"
     },
     {
       "size": 98304,
@@ -252,15 +246,15 @@
     },
     {
       "size": 4194304,
-      "sha256": "7831b296f5009bd2335d9fa1f54d8a998e56dc627e448364adee3cb0f19849fe"
+      "sha256": "b008642ed2600c2be876f72f0f9013441f6dfcb848ac48b87e7c30a734a97d93"
     },
     {
       "size": 4194304,
-      "sha256": "f32da2b43ced93ef76540efcc68d8637c13a504a1aa58707088d47e09c100f78"
+      "sha256": "ec6b3ed03d5fc1bb6358e4bd005fd42405c4044027b3cd28f489894ea1c169e5"
     },
     {
       "size": 4194304,
-      "sha256": "7adf7fd207df4c10b822ae403b2cc775e2ca8d2efe4381b36335180f81fc202e"
+      "sha256": "bb2c458ee392fd528079cd1a180328cad22abbb482a90afef8a49ed9ab9ba5b2"
     },
     {
       "size": 65536,
@@ -278,9 +272,8 @@
       "reuseOffset": 55148544
     },
     {
-      "size": 4194304,
-      "sha256": "58a022745da14bd14a6f5feffde1dae20769dc8914f35b04835b09be9e4b8c01",
-      "reuseOffset": 59342848
+      "size": 4194303,
+      "sha256": "ffb47a1aaa94b2d065016f8a0a03c818c74c3dbc5936ba2338a08d5d4262ba12"
     },
     {
       "size": 352568,
@@ -303,44 +296,12 @@
       "reuseOffset": 65986926
     },
     {
-      "size": 1216506,
-      "sha256": "7c3384f147b296133a70ba561df822fa70057c741a5639d451d38c9db552e165",
-      "reuseOffset": 67035502
+      "size": 4194304,
+      "sha256": "3345c627d8c757c326fd7217deb1a9055d75ea29ece4d0867098cea1db413783"
     },
     {
-      "size": 1048576,
-      "sha256": "12457b40564bfde7040754e5ff3658aabd11aa761cb06ea0bc38f8d987bd1184",
-      "reuseOffset": 68252008
-    },
-    {
-      "size": 1048576,
-      "sha256": "299816fbbb26cf7d7f531a6edd363380c509726c1d95fd31f0ddb4f20dbb09ed",
-      "reuseOffset": 69300584
-    },
-    {
-      "size": 1048576,
-      "sha256": "64a86799a299b178e34ce3277d127c633789d3f1025735d30af6881f0fe76f00",
-      "reuseOffset": 70349160
-    },
-    {
-      "size": 1048576,
-      "sha256": "b78829a83cc91a0b7c9a81ef609a497d61eb457d0cb701d5bde432fa6832d684",
-      "reuseOffset": 71397736
-    },
-    {
-      "size": 1048576,
-      "sha256": "c594d325a28618f461665e8a63543921ff731ee21541673a3b100fad4029a721",
-      "reuseOffset": 72446312
-    },
-    {
-      "size": 1048576,
-      "sha256": "ac21b05209b4177c0830a2b7b03e1b0a7a5b55eca9530fffae92937998e17d25",
-      "reuseOffset": 73494888
-    },
-    {
-      "size": 1048576,
-      "sha256": "aade22e241ea6ed4a5a24d5a4008bca38830a8e3008279d12a64dbf489c97ff5",
-      "reuseOffset": 74543464
+      "size": 2030155,
+      "sha256": "cbbb8c9cab5b47a788177afe120f033f74d298a0f37838d4bb012b7bde4fdbe8"
     },
     {
       "size": 506492,
@@ -819,53 +780,53 @@
     },
     {
       "size": 2850832,
-      "sha256": "ac7fc5704f36ec2275aba2b9ee5ffb72e9b4e1f0a2a3a8bf34b639c8f26b5f61"
+      "sha256": "79dd526c254736ed7e782da33f3c10b8929e8a5e46525a84d5d3425d5042ab54"
     },
     {
       "size": 124,
       "sha256": "7ac15a956df1efecb228939fd90bb6121f7382cd6dbd00484e057af504efb2dc",
-      "reuseOffset": 175713580
+      "reuseOffset": 177515508
     },
     {
       "size": 1056256,
       "sha256": "90edba30aa8c0e65285773a532947e0ac2cb46d8f1db149c3b12365433073678",
-      "reuseOffset": 175713704
+      "reuseOffset": 177515632
     },
     {
       "size": 1048576,
       "sha256": "af3e29d35a3de997fb3f56ac103c695803823845493aa34eeb37c8960f17c98d",
-      "reuseOffset": 176769960
+      "reuseOffset": 178571888
     },
     {
       "size": 1048576,
       "sha256": "67d5360a7a464668e5c1493cc0d0e854eacd66d2363361aebba8918eeb443507",
-      "reuseOffset": 177818536
+      "reuseOffset": 179620464
     },
     {
       "size": 1048576,
       "sha256": "2f8499b703a89d8bcb4de54e164bbcdfd78f43882513f9b6646e805391891da1",
-      "reuseOffset": 178867112
+      "reuseOffset": 180669040
     },
     {
       "size": 3323648,
       "sha256": "e0d8a64866d1ee24225387f1cd4d7e8a15560b35da17a34c5da6df8888947f71",
-      "reuseOffset": 179915688
+      "reuseOffset": 181717616
     },
     {
       "size": 1227032,
       "sha256": "d659803040c06647818d045c152c87e18bc65b3d0fb1850f9b6f16d05e3e9597",
-      "reuseOffset": 183239336
+      "reuseOffset": 185041264
     },
     {
       "size": 1048576,
       "sha256": "5f6482f7fce47bfc6bd831dc7d063a67dfbda09967575f2e1854bb089ca6c0b0",
-      "reuseOffset": 184466368
+      "reuseOffset": 186268296
     },
     {
-      "size": 3235874,
-      "sha256": "719cc8a0b2e30fe0bbe3f7ddab6c8930cda7b95ad46155f0eef5aed13c1852a8"
+      "size": 3235878,
+      "sha256": "ce9ed4393cf0f5c5415b345d8501bd236fb9978e6ae83f90c9f09e0e01109640"
     }
   ],
-  "notes": "إضافة أذان حضرموت خيارًا لجميع الصلوات بما فيها الفجر، مع الحفاظ على اختياراتك الحالية.",
-  "reuseFromCode": 79
+  "notes": "تخفيف مساحة التطبيق دون تغيير جودة الصور والمصحف، وتنظيف ملفات تنزيل التحديث القديمة بعد التثبيت مع الحفاظ على الاستئناف.",
+  "reuseFromCode": 80
 }
