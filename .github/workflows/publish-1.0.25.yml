@@ -1,0 +1,79 @@
+name: Publish Hisn Yawmak 1.0.25
+on:
+  push:
+    branches:
+      - release-1.0.25
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      EXPECTED_MAIN: a4b9c23b165fe8680d82c4fcfbb01700f732269e
+      APK_SHA: ed1028fc483987ad1e9814d01199fbd1c11b8aad0b25c052f2f6c071e8661c88
+    steps:
+      - name: Fetch immutable staging and verified public base
+        run: |
+          set -euo pipefail
+          git clone --depth 1 --branch release-1.0.25 "https://github.com/${GITHUB_REPOSITORY}.git" release-checkout
+          test "$(git -C release-checkout rev-parse HEAD)" = "$GITHUB_SHA"
+          curl -fsSL --retry 3 --max-time 180 "https://github.com/${GITHUB_REPOSITORY}/releases/download/v1.0.24/Hisn-Yawmak-1.0.24%2B24.apk" -o base.apk
+          echo '08461db3ffeb0a9a3be1f16b72b3647f3a37fa45526e27d0345010d7a9bc5f60  base.apk' | sha256sum --check
+          python3 release-checkout/reconstruct.py base.apk release-checkout 'Hisn-Yawmak-1.0.25+25.apk'
+          echo "$APK_SHA  Hisn-Yawmak-1.0.25+25.apk" | sha256sum --check
+          apksigner="$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -1)"
+          "$apksigner" verify --verbose --print-certs 'Hisn-Yawmak-1.0.25+25.apk' | tee signer.txt
+          grep -qi '539d029c32655155dbd736f996a6b95ff6773af85eaf081037d641310234d2be' signer.txt
+          aapt="$(find "$ANDROID_HOME/build-tools" -name aapt | sort -V | tail -1)"
+          "$aapt" dump badging 'Hisn-Yawmak-1.0.25+25.apk' > badging.txt
+          grep -q "package: name='com.ahmed.hisnyawmk' versionCode='25' versionName='1.0.25'" badging.txt
+          python3 - <<'PY'
+          import zipfile, struct
+          with zipfile.ZipFile('Hisn-Yawmak-1.0.25+25.apk') as apk:
+              for abi, cls, machine in [('armeabi-v7a',1,40),('arm64-v8a',2,183),('x86_64',2,62)]:
+                  for name in ('libapp.so','libflutter.so'):
+                      data=apk.read(f'lib/{abi}/{name}')
+                      assert data[:4]==b'\x7fELF' and data[4]==cls and struct.unpack('<H',data[18:20])[0]==machine
+          PY
+      - name: Create exact two-file website commit and release
+        run: |
+          set -euo pipefail
+          gh auth setup-git
+          git clone --depth 1 --branch main "https://github.com/${GITHUB_REPOSITORY}.git" website
+          test "$(git -C website rev-parse HEAD)" = "$EXPECTED_MAIN"
+          if gh release view v1.0.25 --repo "$GH_REPO" >/dev/null 2>&1; then
+            echo 'Release already exists; refusing to replace it.'
+            exit 1
+          fi
+          set +e
+          git -C website ls-remote --exit-code origin refs/tags/v1.0.25
+          tag_status=$?
+          set -e
+          test "$tag_status" = 2
+          python3 - <<'PY'
+          from pathlib import Path
+          old = Path('website/index.html').read_text(encoding='utf-8')
+          wanted = old.replace('/v1.0.24/','/v1.0.25/').replace('1.0.24%2B24.apk','1.0.25%2B25.apk').replace('Hisn-Yawmak-1.0.24.apk','Hisn-Yawmak-1.0.25.apk').replace('>1.0.24<','>1.0.25<').replace('>70.2 MB<','>70.3 MB<')
+          assert wanted != old and wanted == Path('release-checkout/index.html').read_text(encoding='utf-8')
+          PY
+          cp 'Hisn-Yawmak-1.0.25+25.apk' website/app-release.apk
+          cp release-checkout/index.html website/index.html
+          git -C website config user.name 'github-actions[bot]'
+          git -C website config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C website add app-release.apk index.html
+          test "$(git -C website diff --cached --name-only | sort | paste -sd, -)" = 'app-release.apk,index.html'
+          git -C website commit -m 'Release 1.0.25: confirmed reading and post-install update cleanup'
+          commit="$(git -C website rev-parse HEAD)"
+          test "$(git -C website ls-remote origin refs/heads/main | cut -f1)" = "$EXPECTED_MAIN"
+          git -C website push origin "$commit:refs/tags/v1.0.25"
+          gh release create v1.0.25 'Hisn-Yawmak-1.0.25+25.apk' --repo "$GH_REPO" --verify-tag --title 'حصّن يومك 1.0.25 (نسخة تجريبية)' --notes 'Confirmed reading progress, protected session completion and cleanup of installed update files. 221 Flutter tests passed.' --latest
+          mkdir verified-download
+          gh release download v1.0.25 --repo "$GH_REPO" --pattern 'Hisn-Yawmak-1.0.25+25.apk' --dir verified-download
+          echo "$APK_SHA  verified-download/Hisn-Yawmak-1.0.25+25.apk" | sha256sum --check
+          test "$(git -C website ls-remote origin refs/heads/main | cut -f1)" = "$EXPECTED_MAIN"
+          git -C website push origin "$commit:refs/heads/main"
+          test "$(git -C website ls-remote origin refs/heads/main | cut -f1)" = "$commit"
+          echo "Published verified release and main commit: $commit"
