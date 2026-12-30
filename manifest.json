@@ -1,0 +1,148 @@
+{
+  "baseSha256": "11a9d03aa50150a66b737978fa7e1f8b8d0b47888553f10e13c3b133a4d9253f",
+  "baseSize": 73667748,
+  "sha256": "7f3b2a046b81ae43c92201f64ea6773c8579db21ad1d3dcd580410d4429dc80c",
+  "size": 73684128,
+  "parts": [
+    {
+      "size": 524288,
+      "sha256": "3b94869c747f814f0a9ca85eaa0e24067ddb8c2e429e9f155c72ff4cd282c3af",
+      "oldOffset": 0
+    },
+    {
+      "size": 4194304,
+      "sha256": "5713a8179a792a50e8069b93a0aa29957cfe55a03d2f6897997bbe651798b61a",
+      "file": "parts/001.bin"
+    },
+    {
+      "size": 4194304,
+      "sha256": "d8e9dc82a101a308803187118ea072fc3d10025b6d466bd593a8ea2d8546fa75",
+      "file": "parts/002.bin"
+    },
+    {
+      "size": 262144,
+      "sha256": "97d5b19d5b224e15cc4c2cb48f2add3d7ba0085f4fa6c7d67dd305f236ee5ee1",
+      "file": "parts/003.bin"
+    },
+    {
+      "size": 4194304,
+      "sha256": "effdd71405b565c3157dfbce36adf288482d42a186ae824ba54bea10ace18f71",
+      "oldOffset": 9175040
+    },
+    {
+      "size": 4194304,
+      "sha256": "dac522955e605c12a27c2c3491183162a77a598c599c64f6e2a87e6fb9922bf6",
+      "oldOffset": 13369344
+    },
+    {
+      "size": 2883584,
+      "sha256": "f41ab9c0d2f14bc5de833e914bfbeafdeca9c829238fe878452896363cf4edd5",
+      "oldOffset": 17563648
+    },
+    {
+      "size": 4194304,
+      "sha256": "69dcbb91001df18bcc11480379bf9b8f58add5f3d9dc5060cc07abad0721177a",
+      "file": "parts/007.bin"
+    },
+    {
+      "size": 4194304,
+      "sha256": "e4eea57e889eeab34bba7df778914d0d3c8b7934243c2672101fc8b75a241ca2",
+      "file": "parts/008.bin"
+    },
+    {
+      "size": 1310720,
+      "sha256": "1087b9534d4380c267e5d5e6ddcdc06e3203e69e9730d47f66e699535e223ca8",
+      "file": "parts/009.bin"
+    },
+    {
+      "size": 524288,
+      "sha256": "b5bd51eb948e856e043cf94336c7d2d83530be035555652745c27379554d09f2",
+      "oldOffset": 30130176
+    },
+    {
+      "size": 524288,
+      "sha256": "f031333c452df26297f1ffeca6413d242c12340fcb121e6b4f1f02682102f50d",
+      "oldOffset": 10125440
+    },
+    {
+      "size": 4194304,
+      "sha256": "0c86ce31aabda25ff5b99b27f1a1c1bcea3434abe0d37982716dd815be76a8ae",
+      "oldOffset": 31178752
+    },
+    {
+      "size": 2883584,
+      "sha256": "6d899ecb1bfbf2ebdf5fbc006f5deb732d08aeb90b4c8a4aafac3626d071a226",
+      "oldOffset": 35373056
+    },
+    {
+      "size": 4194304,
+      "sha256": "5afc81a7e1e760a9aa5683de090d26b3e1713dbc0d30df24aee95224e77ffae6",
+      "file": "parts/014.bin"
+    },
+    {
+      "size": 4194304,
+      "sha256": "cedd267f8c2f2c71cceb48f20845e06c7c38740f03cc714fd343107fe39b921d",
+      "file": "parts/015.bin"
+    },
+    {
+      "size": 524288,
+      "sha256": "66c3da170e24e27ec15b24951bf8054f1993619ed56de6a945e5cb424102aa37",
+      "file": "parts/016.bin"
+    },
+    {
+      "size": 786432,
+      "sha256": "b427ac4d3a87c869db0f4d6bf356b97bdac4f4e3803cfeea13ccf83a46789000",
+      "oldOffset": 47169536
+    },
+    {
+      "size": 524288,
+      "sha256": "e6c7f793e65d947da6086f1a3bd7626ff2330b7c51a8ed8c16340b65f746021a",
+      "oldOffset": 10035264
+    },
+    {
+      "size": 1572864,
+      "sha256": "314f37b07740c9d212f92ce2c902ee64422e45377309805d3e3a7042cb111dd4",
+      "oldOffset": 48480256
+    },
+    {
+      "size": 262144,
+      "sha256": "633e4011480ca38e010ef742bc0e80668995412efd47b93256eb6ba009435f84",
+      "oldOffset": 12066672
+    },
+    {
+      "size": 4194304,
+      "sha256": "037701a737fd6c2aff392de7a768217f94cd1ec6b529e299652c3345d5dd0a92",
+      "oldOffset": 50315264
+    },
+    {
+      "size": 4194304,
+      "sha256": "8129846a88cd0fb31fbf1049c133175b3bff23cc6e5e257cf1261e3808bfae72",
+      "oldOffset": 54509568
+    },
+    {
+      "size": 4194304,
+      "sha256": "ed62c6122783964c47d831ded899c17570f93820ac5c66deaf826eee1f203a08",
+      "oldOffset": 58703872
+    },
+    {
+      "size": 4194304,
+      "sha256": "35dcf39952eb9d338828d49ba0fad0823c08865ecca4ee3255e12e0b5bb28729",
+      "oldOffset": 62898176
+    },
+    {
+      "size": 4194304,
+      "sha256": "8ff67d09b58ab6065a733065f36504d0867bc76616c123dd891974f140e343f1",
+      "oldOffset": 67092480
+    },
+    {
+      "size": 1835008,
+      "sha256": "80a0d78ff75ffef5b96632c59701838ada1faeb18fbe94c3db9591eb92396c9f",
+      "oldOffset": 71286784
+    },
+    {
+      "size": 545952,
+      "sha256": "ae4dff4659ec02044a0a13a12f48172b2f6f8f79982cbf64772e0b119fe0370e",
+      "file": "parts/027.bin"
+    }
+  ]
+}
